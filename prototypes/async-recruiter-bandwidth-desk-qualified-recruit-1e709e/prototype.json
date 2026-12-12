@@ -1,0 +1,114 @@
+{
+  "slug": "async-recruiter-bandwidth-desk-qualified-recruit-1e709e",
+  "conceptName": "Async Recruiter Bandwidth Desk",
+  "positioning": "A legitimate competitive concept Sebastian could build: an async-first hiring-bandwidth evaluation desk that replaces cold RPO sales calls with a written scorecard - vendors submit pricing, fee terms, coverage, references, and sample QA-reviewed profiles in writing; buyers compare side by side and only talk after the paperwork clears.",
+  "coreFeatures": [
+    "Written vendor intake: rates, success fees, contract terms, recruiter location/time-zone coverage",
+    "Sample profile packet review with QA checklist scoring",
+    "Side-by-side comparison of RPO vendors against in-house hiring cost",
+    "Async Q&A thread instead of introductory calls; call unlocked only after scorecard passes"
+  ],
+  "differentiators": [
+    "Async-first, no-call-until-qualified - the opposite of the templated call-ask sequence in this thread",
+    "Transparent total-cost math (monthly fee + success fee) instead of headline hourly rates",
+    "Built from the buyer's side for small teams like Martinez Worldwide, not the seller's pipeline"
+  ],
+  "mvpBuildPlan": [
+    "Define the vendor scorecard fields from the open questions in Part 2A",
+    "Build a simple intake form + comparison table page",
+    "Seed it with this thread's claimed terms as the first (unverified) vendor row",
+    "Add a draft-reply generator that requests the written packet"
+  ],
+  "risks": [
+    "Low current relevance: Sebastian has no visible hiring need, so this is a concept, not a priority build",
+    "Vendor claims are unverified; scorecard must label claimed vs verified data",
+    "Candidate-data privacy/consent questions apply to any database-driven recruiting"
+  ],
+  "companyName": "Qualified Recruiter, LLC",
+  "productName": "Offshore RPO recruiting service (dedicated recruiters)",
+  "valueProposition": "More candidates, faster hiring, less recruiter work at $9-$13/hr with no long-term commitment, no hefty placement fees, and tools/database included so clients do not use their own licenses.",
+  "publicRepositories": [],
+  "demoableAssets": [],
+  "integrationIdeas": [
+    "No company code footprint to integrate with; any future evaluation would be a services/vendor review, not a technical integration"
+  ],
+  "collaborationNotes": [
+    "Async-first: written packet before any call, per Sebastian's standing rule",
+    "No hiring need is visible right now; keep this as a filed vendor record, not an active evaluation"
+  ],
+  "sharedResources": [
+    {
+      "id": "resource-ad51cd0065",
+      "title": "Written vendor one-pager (to request)",
+      "url": "",
+      "note": "Ask for pricing, success-fee terms, coverage, and references in writing instead of a call - async-first evaluation.",
+      "kind": "document",
+      "addedAt": "2026-12-12T02:48:05.497Z"
+    },
+    {
+      "id": "resource-05b963916a",
+      "title": "RPO vendor scorecard (Part 2C concept)",
+      "url": "",
+      "note": "Compare claimed vs verified terms before any conversation.",
+      "kind": "template",
+      "addedAt": "2026-12-12T02:48:05.498Z"
+    }
+  ],
+  "recommendedTools": [
+    {
+      "id": "tool-eda95e0d2c",
+      "name": "LinkedIn Recruiter",
+      "category": "Sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included with their recruiters; the standard sourcing tool their model depends on.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-f3fa10063f",
+      "name": "Indeed",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-7b97f370c3",
+      "name": "Dice",
+      "category": "Tech job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch; relevant if hiring technical roles.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-1f5498340c",
+      "name": "CareerBuilder",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-f6fafa2e6a",
+      "name": "Monster",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-a8732b57ee",
+      "name": "Sales Navigator",
+      "category": "Prospecting",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the latest message as included; notable because it is a sales tool, suggesting broader outreach use.",
+      "source": "generated"
+    }
+  ],
+  "publishedAt": "2026-12-12T02:48:05.498Z"
+}
