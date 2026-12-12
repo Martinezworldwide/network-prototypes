@@ -1,0 +1,143 @@
+:root {
+  --bg: #10150f;
+  --panel: rgba(24, 34, 28, 0.88);
+  --ink: #f3f7f1;
+  --muted: #9eaea2;
+  --line: rgba(243, 247, 241, 0.14);
+  --accent: #86c48f;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: "Avenir Next", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  color: var(--ink);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(900px 420px at 8% -8%, rgba(134, 196, 143, 0.2), transparent 55%),
+    linear-gradient(165deg, #0d120e, var(--bg) 45%, #152019);
+}
+.glow {
+  position: fixed;
+  inset: auto auto 10% -10%;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: rgba(134, 196, 143, 0.12);
+  filter: blur(40px);
+  pointer-events: none;
+}
+.topbar, main {
+  position: relative;
+  width: min(1040px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+.topbar { display: flex; justify-content: space-between; gap: 1rem; padding: 1.5rem 0 0.5rem; }
+.back { color: var(--accent); text-decoration: none; }
+.eyebrow { margin: 0; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.78rem; }
+.hero {
+  margin: 1rem 0 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: var(--panel);
+}
+.hero h1 {
+  margin: 0.4rem 0 0.8rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.05;
+  font-weight: 500;
+}
+.lead, .value { margin: 0 0 0.8rem; color: var(--muted); line-height: 1.55; max-width: 42rem; }
+.desk-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+.desk-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.desk-nav a:hover { border-bottom-color: var(--accent); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.grid article, .workplace-panel {
+  padding: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--panel);
+}
+.workplace-panel { margin-bottom: 1.5rem; }
+.panel-head { margin-bottom: 0.9rem; }
+h2 { margin: 0 0 0.7rem; font-size: 1rem; letter-spacing: 0.04em; text-transform: uppercase; }
+h3 { margin: 0 0 0.7rem; font-size: 0.95rem; }
+ul, ol { margin: 0; padding-left: 1.1rem; color: var(--muted); line-height: 1.5; }
+.muted { color: var(--muted); }
+.repo { margin-bottom: 0.9rem; }
+.repo h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+.repo a, .card-list a { color: var(--ink); }
+.repo-meta, .chip { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--accent); }
+.card-list, .comment-list { display: grid; gap: 0.8rem; margin-bottom: 1rem; }
+.work-card, .comment-card {
+  padding: 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: rgba(8, 12, 9, 0.35);
+}
+.work-card h3, .comment-card h3 { margin: 0 0 0.35rem; font-size: 1rem; }
+.work-card p, .comment-card p { margin: 0; color: var(--muted); line-height: 1.45; }
+.comment-meta { margin-top: 0.45rem; font-size: 0.8rem; color: var(--accent); }
+.workplace-form {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+.workplace-form label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.workplace-form input,
+.workplace-form textarea,
+.workplace-form select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.7rem;
+  background: rgba(8, 12, 9, 0.55);
+  color: var(--ink);
+  font: inherit;
+}
+.cta-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
+#copy-brief, .workplace-form button, .secondary, .file-label {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+  background: var(--accent);
+  color: #102014;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.secondary, .file-label {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+.file-label { display: inline-flex; align-items: center; }
+.file-label input { display: none; }
+.honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+#copy-brief:hover, .workplace-form button:hover { filter: brightness(1.05); }
+@media (max-width: 640px) {
+  .hero, .grid article, .workplace-panel { border-radius: 0.85rem; }
+}
