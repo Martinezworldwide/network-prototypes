@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Async Recruiter Bandwidth Desk | Network Workplace</title>
+  <meta name="description" content="A legitimate competitive concept Sebastian could build: an async-first hiring-bandwidth evaluation desk that replaces cold RPO sales calls with a written scorecard - vendors submit pricing, fee terms, coverage, references, and sample QA-reviewed profiles in writing; buyers compare side by side and only talk after the paperwork clears.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="back" href="../../">Network Prototypes</a>
+    <p class="eyebrow">Qualified Recruiter, LLC · Offshore RPO recruiting service (dedicated recruiters)</p>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Partnership workplace</p>
+      <h1>Async Recruiter Bandwidth Desk</h1>
+      <p class="lead">A legitimate competitive concept Sebastian could build: an async-first hiring-bandwidth evaluation desk that replaces cold RPO sales calls with a written scorecard - vendors submit pricing, fee terms, coverage, references, and sample QA-reviewed profiles in writing; buyers compare side by side and only talk after the paperwork clears.</p>
+      <p class="value">More candidates, faster hiring, less recruiter work at $9-$13/hr with no long-term commitment, no hefty placement fees, and tools/database included so clients do not use their own licenses.</p>
+      <nav class="desk-nav" aria-label="Workplace sections">
+        <a href="#brief">Brief</a>
+        <a href="#tools">Tools</a>
+        <a href="#resources">Resources</a>
+        <a href="#comments">Comments</a>
+        <a href="#footprint">Open source</a>
+      </nav>
+    </section>
+
+    <section id="brief" class="grid">
+      <article>
+        <h2>Core features</h2>
+        <ul><li>Written vendor intake: rates, success fees, contract terms, recruiter location/time-zone coverage</li><li>Sample profile packet review with QA checklist scoring</li><li>Side-by-side comparison of RPO vendors against in-house hiring cost</li><li>Async Q&amp;A thread instead of introductory calls; call unlocked only after scorecard passes</li></ul>
+      </article>
+      <article>
+        <h2>Differentiators</h2>
+        <ul><li>Async-first, no-call-until-qualified - the opposite of the templated call-ask sequence in this thread</li><li>Transparent total-cost math (monthly fee + success fee) instead of headline hourly rates</li><li>Built from the buyer&#39;s side for small teams like Martinez Worldwide, not the seller&#39;s pipeline</li></ul>
+      </article>
+      <article>
+        <h2>MVP plan</h2>
+        <ol><li>Define the vendor scorecard fields from the open questions in Part 2A</li><li>Build a simple intake form + comparison table page</li><li>Seed it with this thread&#39;s claimed terms as the first (unverified) vendor row</li><li>Add a draft-reply generator that requests the written packet</li></ol>
+      </article>
+      <article>
+        <h2>Risks</h2>
+        <ul><li>Low current relevance: Sebastian has no visible hiring need, so this is a concept, not a priority build</li><li>Vendor claims are unverified; scorecard must label claimed vs verified data</li><li>Candidate-data privacy/consent questions apply to any database-driven recruiting</li></ul>
+      </article>
+    </section>
+
+    <section id="tools" class="workplace-panel">
+      <div class="panel-head">
+        <h2>Industry tools &amp; software</h2>
+        <p class="muted">Industry-relevant SaaS, platforms, CLIs, and software for this vertical. Separate from the company open-source footprint below.</p>
+      </div>
+      <div id="tools-list" class="card-list" aria-live="polite"></div>
+      <form id="tool-form" class="workplace-form">
+        <h3>Add an industry tool</h3>
+        <label class="honeypot" aria-hidden="true">Leave blank <input name="website" tabindex="-1" autocomplete="off"></label>
+        <label>Name <input name="name" maxlength="120" required placeholder="e.g. HubSpot, Salesforce, dbt"></label>
+        <label>Category <input name="category" maxlength="80" placeholder="crm, analytics, manufacturing, security"></label>
+        <label>Kind
+          <select name="kind">
+            <option value="saas">SaaS</option>
+            <option value="software">Software</option>
+            <option value="platform">Platform</option>
+            <option value="library">Library</option>
+            <option value="cli">CLI</option>
+          </select>
+        </label>
+        <label>HTTPS URL <input name="url" type="url" placeholder="https://"></label>
+        <label>Why relevant <textarea name="whyRelevant" maxlength="280" rows="2" placeholder="Why this industry tool matters here"></textarea></label>
+        <button type="submit">Save tool to GitHub workplace.json</button>
+      </form>
+    </section>
+
+    <section id="resources" class="workplace-panel">
+      <div class="panel-head">
+        <h2>Important shared resources</h2>
+        <p class="muted">Docs, decks, demos, and links collaborators should keep together. Saved into workplace.json on GitHub.</p>
+      </div>
+      <div id="resources-list" class="card-list" aria-live="polite"></div>
+      <form id="resource-form" class="workplace-form">
+        <h3>Share a resource</h3>
+        <label class="honeypot" aria-hidden="true">Leave blank <input name="website" tabindex="-1" autocomplete="off"></label>
+        <label>Title <input name="title" maxlength="160" required placeholder="Architecture notes"></label>
+        <label>HTTPS URL <input name="url" type="url" placeholder="https://"></label>
+        <label>Kind
+          <select name="kind">
+            <option value="link">Link</option>
+            <option value="doc">Doc</option>
+            <option value="deck">Deck</option>
+            <option value="video">Video</option>
+            <option value="demo">Demo</option>
+            <option value="note">Note</option>
+            <option value="standard">Standard</option>
+            <option value="guide">Guide</option>
+          </select>
+        </label>
+        <label>Note <textarea name="note" maxlength="400" rows="2" placeholder="Why this matters"></textarea></label>
+        <button type="submit">Save resource to GitHub workplace.json</button>
+      </form>
+    </section>
+
+    <section id="footprint" class="open-source workplace-panel">
+      <h2>Company public open-source footprint</h2>
+      <p class="muted">Part 2B discovery for this company. Not the same as industry workplace tools above.</p>
+      <div class="repo-list"><p class="muted">No public repositories linked for this prototype.</p></div>
+    </section>
+
+    <section id="comments" class="workplace-panel">
+      <div class="panel-head">
+        <h2>Workplace comments</h2>
+        <p class="muted">Async notes. Each post writes into <code>workplace.json</code> in the public GitHub repo.</p>
+      </div>
+      <div id="comments-list" class="comment-list" aria-live="polite"></div>
+      <form id="comment-form" class="workplace-form">
+        <h3>Add a comment</h3>
+        <label class="honeypot" aria-hidden="true">Leave blank <input name="website" tabindex="-1" autocomplete="off"></label>
+        <label>Name <input name="author" maxlength="80" required placeholder="Your name"></label>
+        <label>Comment <textarea name="body" maxlength="2000" rows="4" required placeholder="Share feedback, blockers, or next steps"></textarea></label>
+        <button type="submit">Post comment to GitHub workplace.json</button>
+      </form>
+    </section>
+
+    <section class="cta workplace-panel">
+      <h2>Workplace JSON storage</h2>
+      <p>Source of truth: <code>prototypes/async-recruiter-bandwidth-desk-qualified-recruit-1e709e/workplace.json</code> in the public network-prototypes GitHub repo. Comments, resources, and tools append there directly — no database.</p>
+      <div class="cta-actions">
+        <button id="copy-brief" type="button">Copy partnership brief</button>
+        <button id="export-workplace" type="button" class="secondary">Download workplace.json</button>
+        <button id="reload-workplace" type="button" class="secondary">Reload from GitHub</button>
+      </div>
+      <p id="copy-status" class="muted" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
