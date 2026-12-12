@@ -1,0 +1,80 @@
+{
+  "slug": "async-recruiter-bandwidth-desk-qualified-recruit-1e709e",
+  "conceptName": "Async Recruiter Bandwidth Desk",
+  "updatedAt": "2026-12-12T02:48:05.596Z",
+  "comments": [],
+  "resources": [
+    {
+      "id": "resource-ad51cd0065",
+      "title": "Written vendor one-pager (to request)",
+      "url": "",
+      "note": "Ask for pricing, success-fee terms, coverage, and references in writing instead of a call - async-first evaluation.",
+      "kind": "document",
+      "addedAt": "2026-12-12T02:48:05.497Z"
+    },
+    {
+      "id": "resource-05b963916a",
+      "title": "RPO vendor scorecard (Part 2C concept)",
+      "url": "",
+      "note": "Compare claimed vs verified terms before any conversation.",
+      "kind": "template",
+      "addedAt": "2026-12-12T02:48:05.498Z"
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-eda95e0d2c",
+      "name": "LinkedIn Recruiter",
+      "category": "Sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included with their recruiters; the standard sourcing tool their model depends on.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-f3fa10063f",
+      "name": "Indeed",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-7b97f370c3",
+      "name": "Dice",
+      "category": "Tech job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch; relevant if hiring technical roles.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-1f5498340c",
+      "name": "CareerBuilder",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-f6fafa2e6a",
+      "name": "Monster",
+      "category": "Job board / sourcing",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the pitch as included premium access.",
+      "source": "generated"
+    },
+    {
+      "id": "tool-a8732b57ee",
+      "name": "Sales Navigator",
+      "category": "Prospecting",
+      "kind": "software",
+      "url": "",
+      "whyRelevant": "Named in the latest message as included; notable because it is a sales tool, suggesting broader outreach use.",
+      "source": "generated"
+    }
+  ]
+}
