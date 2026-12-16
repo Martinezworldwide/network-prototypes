@@ -3,11 +3,13 @@
   "demoMembers": [
     {
       "teaser": "Sample: technical recruiter open to introductions to hiring teams",
-      "category": "Recruiting"
+      "category": "Recruiting",
+      "selfVerified": true
     },
     {
       "teaser": "Sample: SaaS founder with a working demo, open to partner introductions",
-      "category": "SaaS"
+      "category": "SaaS",
+      "selfVerified": true
     },
     {
       "teaser": "Sample: agency owner open to client introductions",
