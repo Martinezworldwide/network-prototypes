@@ -6,17 +6,17 @@
   "resources": [
     {
       "id": "resource-ad51cd0065",
-      "title": "Written vendor one-pager (to request)",
+      "title": "Written vendor one-pager template",
       "url": "",
-      "note": "Ask for pricing, success-fee terms, coverage, and references in writing instead of a call - async-first evaluation.",
+      "note": "Pricing, success-fee terms, coverage, and references in writing \u2014 async-first evaluation.",
       "kind": "document",
       "addedAt": "2026-12-12T02:48:05.497Z"
     },
     {
       "id": "resource-05b963916a",
-      "title": "RPO vendor scorecard (Part 2C concept)",
+      "title": "RPO vendor scorecard template",
       "url": "",
-      "note": "Compare claimed vs verified terms before any conversation.",
+      "note": "Compare claimed vs verified terms side by side.",
       "kind": "template",
       "addedAt": "2026-12-12T02:48:05.498Z"
     }
@@ -28,7 +28,7 @@
       "category": "Sourcing",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the pitch as included with their recruiters; the standard sourcing tool their model depends on.",
+      "whyRelevant": "Standard sourcing platform for professional recruiting teams.",
       "source": "generated"
     },
     {
@@ -37,7 +37,7 @@
       "category": "Job board / sourcing",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the pitch as included premium access.",
+      "whyRelevant": "Major job board and candidate sourcing channel.",
       "source": "generated"
     },
     {
@@ -46,7 +46,7 @@
       "category": "Tech job board / sourcing",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the pitch; relevant if hiring technical roles.",
+      "whyRelevant": "Technology-focused job board and sourcing channel.",
       "source": "generated"
     },
     {
@@ -55,7 +55,7 @@
       "category": "Job board / sourcing",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the pitch as included premium access.",
+      "whyRelevant": "Established job board and sourcing channel.",
       "source": "generated"
     },
     {
@@ -64,7 +64,7 @@
       "category": "Job board / sourcing",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the pitch as included premium access.",
+      "whyRelevant": "Established job board and sourcing channel.",
       "source": "generated"
     },
     {
@@ -73,7 +73,7 @@
       "category": "Prospecting",
       "kind": "software",
       "url": "",
-      "whyRelevant": "Named in the latest message as included; notable because it is a sales tool, suggesting broader outreach use.",
+      "whyRelevant": "Prospecting and account-research tool used by business development teams.",
       "source": "generated"
     }
   ]

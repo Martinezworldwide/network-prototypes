@@ -2,20 +2,20 @@
 // Storage: load workplace.json from the public repo; appends write back into that same GitHub JSON file.
 const brief = {
   "conceptName": "Async Recruiter Bandwidth Desk",
-  "positioning": "A legitimate competitive concept Sebastian could build: an async-first hiring-bandwidth evaluation desk that replaces cold RPO sales calls with a written scorecard - vendors submit pricing, fee terms, coverage, references, and sample QA-reviewed profiles in writing; buyers compare side by side and only talk after the paperwork clears.",
-  "companyName": "Qualified Recruiter, LLC",
-  "productName": "Offshore RPO recruiting service (dedicated recruiters)",
+  "positioning": "An original concept by Sebastian Martinez: an async-first evaluation desk for recruiting bandwidth. Vendors submit pricing, fee terms, coverage, references, and sample QA-reviewed profiles in writing; buyers compare side by side on a written scorecard and only schedule a conversation after the paperwork clears.",
+  "companyName": "Martinez Worldwide",
+  "productName": "Async Recruiter Bandwidth Desk",
   "coreFeatures": [
     "Written vendor intake: rates, success fees, contract terms, recruiter location/time-zone coverage",
     "Sample profile packet review with QA checklist scoring",
     "Side-by-side comparison of RPO vendors against in-house hiring cost",
-    "Async Q&A thread instead of introductory calls; call unlocked only after scorecard passes"
+    "Async Q&A discussion instead of introductory calls; scheduling unlocked only after the scorecard passes"
   ],
   "mvpBuildPlan": [
-    "Define the vendor scorecard fields from the open questions in Part 2A",
+    "Define the vendor scorecard fields: pricing, fees, coverage, references, sample quality",
     "Build a simple intake form + comparison table page",
-    "Seed it with this thread's claimed terms as the first (unverified) vendor row",
-    "Add a draft-reply generator that requests the written packet"
+    "Seed the comparison table with example vendor rows, clearly labeled",
+    "Add an async contribution flow: short video, demo link, deck, or written summary"
   ],
   "slug": "async-recruiter-bandwidth-desk-qualified-recruit-1e709e"
 };
@@ -133,7 +133,7 @@ function renderComments() {
   if (!root) return;
   const comments = [...(workplace.comments || [])].sort((a, b) => String(a.createdAt).localeCompare(String(b.createdAt)));
   if (!comments.length) {
-    root.innerHTML = "<p class=\"muted\">No comments yet. Start the async thread for this workplace.</p>";
+    root.innerHTML = "<p class=\"muted\">No comments yet. Start the async discussion for this workplace.</p>";
     return;
   }
   root.innerHTML = comments.map((comment) => `
